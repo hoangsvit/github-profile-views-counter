@@ -24,10 +24,10 @@
 			<code>2026/11/1</code>
 		</td>
 		<td>
-			<code>27475</code>
+			<code>28098</code>
 		</td>
 		<td>
-			<code>56417</code>
+			<code>57747</code>
 		</td>
 	</tr>
 	<tr>
@@ -151,21 +151,10 @@
 			<code>0</code>
 		</td>
 	</tr>
-	<tr>
-		<td>
-			<code>2025/11/1</code>
-		</td>
-		<td>
-			<code>0</code>
-		</td>
-		<td>
-			<code>0</code>
-		</td>
-	</tr>
 </table>
 
 </details>
-<small><i>Last updated on 2026/11/30 3:43 PM UTC</i></small>
+<small><i>Last updated on 2026/12/1 6:09 AM UTC</i></small>
 
 ## ✂️Copy and 📋 Paste
 ### SVG Badge
